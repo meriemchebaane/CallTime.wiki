@@ -1,3 +1,8 @@
+## Groupe:
+
+* Nom 1 : Ibrahim Abdelkader, IAM
+* Nom 2 :  Meriem Chebaane, IAM
+
 ## C’est quoi « Call Time » ? : 
 
 Avez-vous déjà été déborder par le nombre d’appels et de messages entrants ?
