@@ -17,7 +17,9 @@ Notre solution « Call Time » proposera une solution ultime à tout problème d
 ## Le scénario d’utilisation typique : 
 
 On considère une personne lambda appelé Bob qui a choisit d'installer "Call Time" pour répondre à ses besoins spécifiques.
+
 Le premier besoin de Bob était d'avoir deux listes résumant ses contact en deux groupe "autorisés et non autorisés" triés par ordre prioritaire et actualisés pour chaque période de la journée.
+
 Le deuxième Besoin de Bob est d'avoir une application qui lui garantie une protection temps réel des appels non désirables pendants les différentes phases de sa longue journée, c'est pour quoi en assistant à sa réunion importante aujourd'hui Bob n'a rien à craindre des appels aléatoires de son ami Daniel et il sait d'avance que même si ce dernier l'appel "Call Time" va lui rappeler de le recontacter ultérieurement.  
    
 ## Matériel de travail : 
