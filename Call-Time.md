@@ -7,7 +7,7 @@
 
 Avez-vous déjà été déborder par le nombre d’appels et de messages entrants ?
 
-Avez-vous déjà été déranger par un collègue du travail pendant votre soirée ?   
+Avez-vous déjà été déranger par un collègue du travail pendant votre soirée de fin de semaine ?   
 
 
 
@@ -16,15 +16,15 @@ Notre solution « Call Time » proposera une solution ultime à tout problème d
 
 ## Le scénario d’utilisation typique : 
 
-On considère une personne lambda appelé Bob, Bob utilise « Call Time » depuis quelques jours, aujourd’hui Bob a sa liste de contacts actualisée par ordre de contact autorisé pour cette période de la journée.
-
-Aussi Bob assiste aujourd’hui à une réunion importante avec ses supérieurs de travail et il avait oublié de mettre son téléphone en mode réunion. Pendant ce temps Daniel, un ami de Bob, est une personne non souhaitée pendant les heures du travail. Notre application décidera alors de bloquer l’appel de Daniel mais ce n’est pas tout, dès que les heures de travail s’achèvent « Call Time » proposera de rappeler Daniel mais si Bob avait l’habitude d’ignoré les messages et les appels de Daniel « Call Time » afficherait en premier une option pour le bloquer.
-
+On considère une personne lambda appelé Bob qui a choisit d'installer "Call Time" pour répondre à ses besoins spécifiques.
+Le premier besoin de Bob était d'avoir deux listes résumant ses contact en deux groupe "autorisés et non autorisés" triés par ordre prioritaire et actualisés pour chaque période de la journée.
+Le deuxième Besoin de Bob est d'avoir une application qui lui garantie une protection temps réel des appels non désirables pendants les différentes phases de sa longue journée, c'est pour quoi en assistant à sa réunion importante aujourd'hui Bob n'a rien à craindre des appels aléatoires de son ami Daniel et il sait d'avance que même si ce dernier l'appel "Call Time" va lui rappeler de le recontacter ultérieurement.  
+   
 ## Matériel de travail : 
 
 * 	Référence du Smartphone : Huawei P8 Lite
 * 	Caractéristiques de l'OS : Android 6.0
-* 	Caractéristiques des environnements logiciels utilisables pour développer sur ce SmartPhone : Android studio, Visual Studio (Xamarin)
+* 	Caractéristiques des environnements logiciels utilisables pour développer sur ce SmartPhone : Android studio
 * 	Caractéristiques techniques :
 	  * Lien vers les fiches techniques du constructeur : http://consumer.huawei.com/en/phones/p8-lite	       
           * Résumé des fiches techniques en termes de ressources du SmartPhone (capteurs mais aussi Data collectés par le 
@@ -61,7 +61,7 @@ Ces périodes sont :
 * L’après midi
 * Le soir
 
-L’algorithme calculera alors les contacts autorisés pour chacune de ces périodes en se basant sur un nombre bien définit de paramètres liés aux entrées.  
+L’algorithme définira alors les contacts autorisés et non autorisés pour chacune de ces périodes en se basant sur un ensemble de criétres.  
 
 
 
