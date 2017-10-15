@@ -9,15 +9,16 @@ Avez-vous déjà été déborder par le nombre d’appels et de messages entrant
 
 Avez-vous déjà été déranger par un collègue du travail pendant votre soirée ?   
 
-Avez-vous déjà oublié de rappeler votre collègue lequel vous avez ignoré l’appel pendant des heures autres que les heures du travail ?
 
-Notre solution « Call Time » proposera une solution ultime à tout problème de ce genre et aura comme objectif d’aider les personnes possédant une grande liste de contact avec un grand trafic d’appels et de messages généralement difficile à gérer.
-« Call Time » permettra de distinguer entre deux types d’appelants « Autorisé et non Autorisé » dans une plage horaire bien spécifique et suivant des calculs basés sur une multitude de paramétré récupérer des actions antérieures de l’utilisateur.
+
+Notre solution « Call Time » proposera une solution ultime à tout problème de ce genre et aura comme objectif d’aider les personnes possédant une grande liste de contact avec un grand trafic d’appels et de SMS généralement difficile à gérer.
+« Call Time » permettra de distinguer entre deux types d’appelants « Autorisé et non Autorisé » dans une plage horaire bien spécifique et suivant des calculs basés sur la listes des appels et SMS téléphoniques.
 
 ## Le scénario d’utilisation typique : 
 
-On considère une personne lambda appelé Bob, Bob utilise « Call Time » depuis quelques jours, aujourd’hui Bob a sa liste de contacts actualisé par ordre de contact autorisé pour cette période de la journée.
-Aussi Bob assiste aujourd’hui une réunion importante avec ses supérieurs et il avait oublié de mettre son téléphone en mode réunion, pendant ce temps Daniel, un ami de Bob, est une personne non souhaitée pendant les heures du travail. Notre application décidera alors de bloquer l’appel de Daniel mais ce n’est pas tout, dès que les heures de travail s’achèvent « Call Time » proposera de réappeler Daniel mais si Bob avait l’habitude d’ignoré les messages et les appels de Daniel « Call Time » afficherait en premier une option pour le bloquer.
+On considère une personne lambda appelé Bob, Bob utilise « Call Time » depuis quelques jours, aujourd’hui Bob a sa liste de contacts actualisée par ordre de contact autorisé pour cette période de la journée.
+
+Aussi Bob assiste aujourd’hui à une réunion importante avec ses supérieurs de travail et il avait oublié de mettre son téléphone en mode réunion. Pendant ce temps Daniel, un ami de Bob, est une personne non souhaitée pendant les heures du travail. Notre application décidera alors de bloquer l’appel de Daniel mais ce n’est pas tout, dès que les heures de travail s’achèvent « Call Time » proposera de rappeler Daniel mais si Bob avait l’habitude d’ignoré les messages et les appels de Daniel « Call Time » afficherait en premier une option pour le bloquer.
 
 ## Matériel de travail : 
 
