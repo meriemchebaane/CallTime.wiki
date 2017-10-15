@@ -60,6 +60,7 @@ Ces périodes sont :
 * La pause du déjeuner
 * L’après midi
 * Le soir
+
 L’algorithme calculera alors les contacts autorisés pour chacune de ces périodes en se basant sur un nombre bien définit de paramètres liés aux entrées.  
 
 
