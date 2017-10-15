@@ -1,8 +1,11 @@
 ## C’est quoi « Call Time » ? : 
 
 Avez-vous déjà été déborder par le nombre d’appels et de messages entrants ?
+
 Avez-vous déjà été déranger par un collègue du travail pendant votre soirée ?   
+
 Avez-vous déjà oublié de rappeler votre collègue lequel vous avez ignoré l’appel pendant des heures autres que les heures du travail ?
+
 Notre solution « Call Time » proposera une solution ultime à tout problème de ce genre et aura comme objectif d’aider les personnes possédant une grande liste de contact avec un grand trafic d’appels et de messages généralement difficile à gérer.
 « Call Time » permettra de distinguer entre deux types d’appelants « Autorisé et non Autorisé » dans une plage horaire bien spécifique et suivant des calculs basés sur une multitude de paramétré récupérer des actions antérieures de l’utilisateur.
 
