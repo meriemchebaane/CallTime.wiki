@@ -76,7 +76,7 @@ L’algorithme définira alors les contacts autorisés et non autorisés pour ch
 
 La communication entre les différentes composantes de notre système sera effectuée à l’aide du protocole REST.
 Ce système est composé de trois parties principales:
-* Une application clientèle 
+* Une application cliente qui permet l'accès et la récupération des données téléphoniques (appels, SMS et contacts), l'intégration et l'utilisation de Firebase afin de mettre à jour la base de données en temps réel, l'affichage des contacts désirable et non désirable pour chaque période de la journée et la gestion des notifications (autorisation de l'accès au données téléphonique, rappel d'appeler un contact,etc.)
 * Un serveur contenant toute la logique des traitement de données: l'algorithme d’apprentissage à utiliser 
 * Une base de données en temps réel grâce à Firebase
 
