@@ -68,7 +68,7 @@ Ces périodes sont :
 * L’après midi
 * Le soir
 
-L’algorithme définira alors les contacts autorisés et non autorisés pour chacune de ces périodes en se basant sur un ensemble de criétres.  
+L’algorithme définira alors les contacts autorisés et non autorisés pour chacune de ces périodes en se basant sur un ensemble de critères.  
 
 
 
