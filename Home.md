@@ -68,7 +68,18 @@ Ces périodes sont :
 * L’après midi
 * Le soir
 
-L’algorithme définira alors les contacts autorisés et non autorisés pour chacune de ces périodes en se basant sur un ensemble de critères.  
+L’algorithme définira alors les contacts autorisés et non autorisés pour chacune de ces périodes en se basant sur un ensemble de critères. 
+
+## L'architecture globale de "Call Time" :
+
+  ![](https://github.com/meriemchebaane/CallTime/blob/master/architecture.png)
+
+La communication entre les différentes composantes de notre système sera effectuée à l’aide du protocole REST.
+Ce système est composé de trois parties principales:
+* Une application clientèle 
+* Un serveur contenant toute la logique des traitement de données: l'algorithme d’apprentissage à utiliser 
+* Une base de données en temps réel grâce à Firebase
+
 
 
 
