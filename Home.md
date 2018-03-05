@@ -86,4 +86,6 @@ Pour installer l'application mobile sur cible Android, suivre les étapes suivan
 - Cliquez sur “Le bouton au-dessous” pour synchroniser les données, attention vous devez avoir un accès à internet 3G, 4G ou WIFI. 
 - Vérifier aussi si tous les autorisations de permissions sont bien délivrées
 
+![](https://github.com/meriemchebaane/CallTime/blob/master/Images1.png)
+
  
