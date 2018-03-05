@@ -39,7 +39,7 @@ Le deuxième Besoin de Bob est d'avoir une application qui lui garantie une prot
 
 ## Ressources utilisées dans le Projet : 
 
-En termes de capteur, nous utilisant les informations stockées dans le système du SmartPhone afin d’obtenir l’historique liée aux appels et SMS.
+En termes de capteur, nous utilisant les informations stockées dans le système du SmartPhone afin d’obtenir l’historique liée aux appels.
 
 Pour les appels on se focalisera sur :
 
@@ -49,14 +49,7 @@ Pour les appels on se focalisera sur :
 * Le nom du contact lié à l’appel 
 * La date et l’heure de l’appel
 
-Pour les SMS on se focalisera sur :
- 
-* Les SMS lus
-* Les SMS non lus 
-* Le nom du contact lié au SMS
-* La date et l’heure de du SMS
-
-On se basera sur les Api de Android afin d’accéder à la base de données des SMS et des appels stockés dans la mémoire du téléphone.
+On se basera sur les Api de Android afin d’accéder à la base de données des appels stockés dans la mémoire du téléphone.
 
 ## L’algorithme d’apprentissage utilisé : 
 
