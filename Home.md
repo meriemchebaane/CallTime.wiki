@@ -83,9 +83,12 @@ Pour installer l'application mobile sur cible Android, suivre les étapes suivan
 - Allez dans l'application “Téléchargement” et cliquez sur le fichier .apk
 - Sélectionnez “Installer”
 - Ouvrir l'application
-- Cliquez sur “Le bouton au-dessous” pour synchroniser les données, attention vous devez avoir un accès à internet 3G, 4G ou WIFI. 
 - Vérifier aussi si tous les autorisations de permissions sont bien délivrées
-
+- Cliquez sur “Le bouton au-dessous” pour synchroniser les données, attention vous devez avoir un accès à internet 3G, 4G ou WIFI. 
+- Suite à la synchronisation des données, vous recevez une liste des favoris dans le plage de temps actuel comme ci-dessous:
 ![](https://github.com/meriemchebaane/CallTime/blob/master/Image1.png)
+- De plus il exist en arrière plan un service qui bloc les appels entrants défavorisés dans ce plage de temps.
+
+Vous trouvez plus de détails sur le rendu final (description du code, deploiement et des limites de projet) dans le lien suivant: https://github.com/meriemchebaane/CallTime/tree/master/Rendu%20Final
 
  
