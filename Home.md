@@ -73,7 +73,6 @@ Ce système est composé de trois parties principales:
 * Un serveur contenant toute la logique des traitement de données: l'algorithme d’apprentissage à utiliser 
 * Une base de données en temps réel grâce à Firebase
 
-
-
-
+## Rendu Final :
+Ci-dessous le lien pour accéder au code source final de la partie backend (serveurnode js) et la partie mobile (projet android studio) : https://github.com/meriemchebaane/CallTime/tree/master/Rendu%20Final/D%C3%89VELOPPEMENT
  
