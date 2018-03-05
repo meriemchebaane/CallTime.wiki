@@ -75,4 +75,15 @@ Ce système est composé de trois parties principales:
 
 ## Rendu Final :
 Ci-dessous le lien pour accéder au code source final de la partie backend (serveurnode js) et la partie mobile (projet android studio) : https://github.com/meriemchebaane/CallTime/tree/master/Rendu%20Final/D%C3%89VELOPPEMENT
+
+Pour installer l'application mobile sur cible Android, suivre les étapes suivantes: 
+- Téléchargement : télécharger l'APK suivant sur votre téléphone mobile : https://github.com/meriemchebaane/CallTime/blob/master/Rendu%20Final/D%C3%89PLOIEMENT/APPs%20SMART%20PHONE/Call-Time.apk
+
+- Choisir “Téléchargement direct”
+- Allez dans l'application “Téléchargement” et cliquez sur le fichier .apk
+- Sélectionnez “Installer”
+- Ouvrir l'application
+- Cliquez sur “Le bouton au-dessous” pour synchroniser les données, attention vous devez avoir un accès à internet 3G, 4G ou WIFI. 
+- Vérifier aussi si tous les autorisations de permissions sont bien délivrées
+
  
