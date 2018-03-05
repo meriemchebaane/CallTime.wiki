@@ -72,7 +72,7 @@ L’algorithme définira alors les contacts autorisés et non autorisés pour ch
 
 ## L'architecture globale de "Call Time" :
 
-  ![](https://github.com/meriemchebaane/CallTime/blob/master/image2.png)
+  ![](https://github.com/meriemchebaane/CallTime/blob/master/Image2.png)
 
 La communication entre les différentes composantes de notre système sera effectuée à l’aide du protocole REST.
 Ce système est composé de trois parties principales:
