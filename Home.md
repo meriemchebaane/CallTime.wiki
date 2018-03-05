@@ -93,4 +93,10 @@ Pour installer l'application mobile sur cible Android, suivre les étapes suivan
 
 Vous trouvez plus de détails sur le rendu final (description du code, deploiement et des limites de projet) dans le lien suivant: https://github.com/meriemchebaane/CallTime/tree/master/Rendu%20Final
 
+- Déploiement: https://github.com/meriemchebaane/CallTime/tree/master/Rendu%20Final/D%C3%89PLOIEMENT
+- Développement: https://github.com/meriemchebaane/CallTime/tree/master/Rendu%20Final/D%C3%89VELOPPEMENT
+- Limites: https://github.com/meriemchebaane/CallTime/blob/master/Rendu%20Final/Limits.docx
+
+
+
  
